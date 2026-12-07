@@ -1,24 +1,21 @@
-# Elektromobilność w Polsce
-
-Eksploracyjna analiza danych dotycząca popularyzacji samochodów elektrycznych w Polsce, na tle innych krajów UE oraz w podziale na regiony. Projekt łączy statystyki Eurostatu o samochodach osobowych według rodzaju napędu z danymi regionalnymi Głównego Urzędu Statystycznego (GUS) oraz danymi o infrastrukturze ładowania (EIPA).
-
+# Elektromobilność w Polsce na tle Unii Europejskiej
+ 
+Eksploracyjna analiza danych o samochodach osobowych według rodzaju napędu w Polsce w porównaniu z pozostałymi krajami UE. Projekt obejmuje nowe rejestracje oraz cały park samochodów, a jego wynikiem jest zbiór danych przygotowany do użycia w modelach uczenia maszynowego.
+ 
 ## Pytania badawcze
-
-1. Jak od 2016 roku zmieniał się w Polsce udział samochodów elektrycznych (BEV) i hybryd plug-in (PHEV) w nowych rejestracjach oraz w całym parku samochodowym?
-2. Jak Polska wypada na tle innych krajów UE i czy poziom elektromobilności jest powiązany z PKB per capita?
-3. Które województwa mają najwyższy udział samochodów z napędem alternatywnym i czy ma to związek z dochodami, urbanizacją oraz dostępnością ładowarek?
-4. Czy zmiany w rządowych programach dopłat (Mój Elektryk, NaszEauto) są widoczne w rocznych trendach rejestracji?
-
+ 
+1. Jak zmieniał się udział samochodów elektrycznych (BEV) i hybryd plug-in (PHEV) w nowych rejestracjach i w parku samochodów w Polsce od 2013 roku?
+2. Jak Polska wypada na tle UE pod względem udziału samochodów elektrycznych, miejsca w rankingu i tempa wzrostu?
+3. Jak zmieniała się struktura napędów (benzyna, diesel, hybrydy, LPG, elektryczne) w Polsce w porównaniu z UE?
+4. Jak szybko nowe rejestracje zmieniają strukturę całego parku samochodów w Polsce i w innych krajach UE?
+5. Które kraje UE mają strukturę napędów najbardziej zbliżoną do Polski?
 ## Źródła danych
-
-- [Eurostat](https://ec.europa.eu/eurostat/databrowser/) – nowe samochody osobowe (`road_eqr_carpda`) i park samochodów osobowych (`road_eqs_carpda`) według rodzaju napędu, PKB per capita (`nama_10_pc`)
-- [GUS BDL](https://bdl.stat.gov.pl/) – Bank Danych Lokalnych (zarejestrowane pojazdy, ludność, wynagrodzenia według regionów)
-- [EIPA](https://eipa.udt.gov.pl/) – Ewidencja Infrastruktury Paliw Alternatywnych (stacje ładowania)
-
-Szczegóły źródeł (kody tabel, daty pobrania, opis kolumn) w [`docs/data_sources.md`](docs/data_sources.md).
-
+ 
+- [Eurostat `road_eqr_carpda`](https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table) – nowe rejestracje samochodów osobowych według rodzaju napędu
+- [Eurostat `road_eqs_carpda`](https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table) – park samochodów osobowych według rodzaju napędu
+Szczegóły w `docs/data_sources.md`.
+ 
 ## Status
-
-Projekt w trakcie realizacji. Plan prac: [`docs/PLAN.md`](docs/PLAN.md).
-
-Projekt zaliczeniowy z przedmiotu *Eksploracyjna analiza danych*, Politechnika Bydgoska.
+ 
+Projekt w trakcie realizacji. Projekt zaliczeniowy z przedmiotu *Eksploracyjna analiza danych*, Politechnika Bydgoska.
+ 
